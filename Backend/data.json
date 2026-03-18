@@ -1,0 +1,18 @@
+[
+  {
+    "trainId": 1,
+    "trainName": "Chennai Express",
+    "date": "2026-03-20",
+    "totalSeats": 10,
+    "availableSeats": 10,
+    "bookings": []
+  },
+  {
+    "trainId": 2,
+    "trainName": "Madurai Express",
+    "date": "2026-03-21",
+    "totalSeats": 8,
+    "availableSeats": 8,
+    "bookings": []
+  }
+]
